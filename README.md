@@ -15,4 +15,4 @@ AI safety researcher (PhD, Boston University '24). I study how models can be mad
 | [llm-backdoor-attribution](https://github.com/pkiourti/llm-backdoor-attribution) | Intermediate-layer attributions detect 95% of backdoor triggers at 1% FPR on Phi-3.5, where embedding-layer signals fail |
 | [llm-jailbreak-detection](https://github.com/pkiourti/llm-jailbreak-detection) | GCG/PAIR vs. attribution and probe defenses, with a hand audit showing ~half of "successful" jailbreaks aren't actually harmful |
 
-🌐 [pkiourti.github.io](https://pkiourti.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/pkiourti) · ✉️ pkiourti@gmail.com
+🌐 [pkiourti.github.io](https://pkiourti.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/pkiourti)
